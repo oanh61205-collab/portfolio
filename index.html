@@ -70,21 +70,27 @@
          THANH ĐIỀU HƯỚNG TỐI GIẢN (STICKY EDITORIAL NAV)
     ========================================================= -->
     <nav class="sticky top-0 z-40 bg-[#FAF8F5]/92 backdrop-blur-md border-b ed-hairline">
-        <div class="max-w-5xl mx-auto px-5 sm:px-8 py-3.5 flex items-center justify-between gap-4">
-            <a href="#top" class="font-mono-ed text-xs font-bold tracking-widest uppercase text-[#18181B] flex items-center gap-2">
+        <div class="max-w-5xl mx-auto px-5 sm:px-8 py-3.5 flex items-center justify-between gap-3">
+            <a href="#top" class="font-mono-ed text-xs font-bold tracking-widest uppercase text-[#18181B] flex items-center gap-2 shrink-0">
                 <span class="w-2 h-2 rounded-full bg-[#881337]"></span>
-                BÙI THỊ OANH
+                <span data-i18n="brandName">BÙI THỊ OANH</span>
             </a>
 
             <div class="hidden md:flex items-center gap-7 text-xs font-mono-ed uppercase tracking-wider text-stone-600">
-                <a href="#education" class="hover:text-[#881337] transition">Học vấn</a>
-                <a href="#experience" class="hover:text-[#881337] transition">Kinh nghiệm</a>
-                <a href="#projects" class="hover:text-[#881337] transition">Dự án</a>
-                <a href="#contact" class="hover:text-[#881337] transition">Liên hệ</a>
+                <a href="#education" data-i18n="navEducation" class="hover:text-[#881337] transition">Học vấn</a>
+                <a href="#experience" data-i18n="navExperience" class="hover:text-[#881337] transition">Kinh nghiệm</a>
+                <a href="#projects" data-i18n="navProjects" class="hover:text-[#881337] transition">Dự án</a>
+                <a href="#contact" data-i18n="navContact" class="hover:text-[#881337] transition">Liên hệ</a>
             </div>
 
-            <div class="flex items-center gap-2.5">
-                <a href="assets/CV_Bui_Thi_Oanh.pdf" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 rounded-full bg-[#18181B] text-[#FAF8F5] text-[11px] font-mono-ed font-semibold hover:bg-[#881337] transition">
+            <div class="flex items-center gap-2">
+                <!-- VI / EN Language Switcher -->
+                <div class="inline-flex items-center rounded-full border ed-hairline bg-white p-0.5 text-[11px] font-mono-ed font-semibold" role="group" aria-label="Language switcher">
+                    <button type="button" id="lang-btn-vi" onclick="setLanguage('vi')" class="px-2.5 py-1 rounded-full bg-[#18181B] text-[#FAF8F5] transition">VI</button>
+                    <button type="button" id="lang-btn-en" onclick="setLanguage('en')" class="px-2.5 py-1 rounded-full text-stone-600 hover:text-[#18181B] transition">EN</button>
+                </div>
+
+                <a href="assets/CV_Bui_Thi_Oanh.pdf" target="_blank" rel="noopener noreferrer" data-i18n="navDownloadCV" class="px-3.5 py-1.5 rounded-full bg-[#18181B] text-[#FAF8F5] text-[11px] font-mono-ed font-semibold hover:bg-[#881337] transition whitespace-nowrap">
                     TẢI CV ↓
                 </a>
             </div>
@@ -116,7 +122,7 @@
             <div class="md:col-span-7 space-y-6">
                 <div class="space-y-2">
                     <p class="font-mono-ed text-xs uppercase tracking-widest text-[#14532D] font-semibold">00 / PROFILE & POSITIONING</p>
-                    <h2 class="font-editorial text-4xl sm:text-5xl font-bold text-[#18181B] leading-tight">
+                    <h2 data-i18n="heroName" class="font-editorial text-4xl sm:text-5xl font-bold text-[#18181B] leading-tight">
                         Bùi Thị Oanh
                     </h2>
                     <p class="font-mono-ed text-xs sm:text-sm text-[#881337] font-medium">
@@ -124,20 +130,20 @@
                     </p>
                 </div>
 
-                <p class="text-base sm:text-lg text-stone-700 leading-relaxed">
+                <p data-i18n-html="heroBio1" class="text-base sm:text-lg text-stone-700 leading-relaxed">
                     Sinh viên chuyên ngành <strong class="text-[#18181B]">Quản trị Thương hiệu</strong> tại Đại học Thương mại với định hướng phát triển chuyên sâu trong mảng <strong class="text-[#18181B]">Product Marketing</strong>. Mình tập trung kết nối nghiên cứu người dùng, định vị giá trị sản phẩm và chiến lược Go-to-Market để chuyển hóa tính năng thành thông điệp thuyết phục, tạo tăng trưởng bền vững cho sản phẩm.
                 </p>
 
-                <p class="text-sm sm:text-base text-stone-600 leading-relaxed">
+                <p data-i18n-html="heroBio2" class="text-sm sm:text-base text-stone-600 leading-relaxed">
                     Có nền tảng tư duy chiến lược bài bản qua các dự án thực tế (ứng dụng chăm sóc mẹ bầu <em>MamaCare</em>, chiến lược thâm nhập thị trường quốc tế <em>Phúc Long</em>, sản phẩm số <em>Bước Việt</em>) kết hợp khả năng trực tiếp triển khai nội dung, thiết kế ấn phẩm truyền thông và vận hành phễu khách hàng đa kênh.
                 </p>
 
                 <!-- Quick CTA Buttons -->
                 <div class="flex flex-wrap items-center gap-3 pt-1">
-                    <a href="#projects" class="px-5 py-2.5 rounded-md bg-[#18181B] text-[#FAF8F5] text-xs font-mono-ed font-semibold hover:bg-[#881337] transition">
+                    <a href="#projects" data-i18n="heroCtaProjects" class="px-5 py-2.5 rounded-md bg-[#18181B] text-[#FAF8F5] text-xs font-mono-ed font-semibold hover:bg-[#881337] transition">
                         KHÁM PHÁ DỰ ÁN →
                     </a>
-                    <a href="#contact" class="px-5 py-2.5 rounded-md border border-[#18181B] text-[#18181B] text-xs font-mono-ed font-semibold hover:bg-stone-100 transition">
+                    <a href="#contact" data-i18n="heroCtaContact" class="px-5 py-2.5 rounded-md border border-[#18181B] text-[#18181B] text-xs font-mono-ed font-semibold hover:bg-stone-100 transition">
                         LIÊN HỆ TRAO ĐỔI
                     </a>
                 </div>
@@ -146,15 +152,15 @@
                 <div class="grid grid-cols-3 gap-4 pt-6 border-t ed-hairline">
                     <div>
                         <p class="font-editorial text-2xl sm:text-3xl font-bold text-[#881337]">3.56</p>
-                        <p class="text-xs text-stone-500 mt-1">GPA Tích lũy / 4.0 (TMU)</p>
+                        <p data-i18n="highlightGpa" class="text-xs text-stone-500 mt-1">GPA Tích lũy / 4.0 (TMU)</p>
                     </div>
                     <div>
                         <p class="font-editorial text-2xl sm:text-3xl font-bold text-[#14532D]">2024</p>
-                        <p class="text-xs text-stone-500 mt-1">Giải Khuyến khích Startup TMU</p>
+                        <p data-i18n="highlightAward" class="text-xs text-stone-500 mt-1">Giải Khuyến khích Startup TMU</p>
                     </div>
                     <div>
                         <p class="font-editorial text-2xl sm:text-3xl font-bold text-[#18181B]">3</p>
-                        <p class="text-xs text-stone-500 mt-1">Dự án Sản phẩm & Thương hiệu</p>
+                        <p data-i18n="highlightProjects" class="text-xs text-stone-500 mt-1">Dự án Sản phẩm & Thương hiệu</p>
                     </div>
                 </div>
             </div>
@@ -171,7 +177,7 @@
                     />
                 </div>
                 <p class="text-[11px] font-mono-ed text-stone-500 flex justify-between">
-                    <span>FIG. 01 — BÙI THỊ OANH</span>
+                    <span data-i18n="portraitCaption">FIG. 01 — BÙI THỊ OANH</span>
                     <span>TMU • HANOI</span>
                 </p>
             </div>
@@ -189,19 +195,19 @@
                 <div class="md:col-span-5 space-y-5">
                     <div>
                         <p class="font-mono-ed text-xs text-stone-500">2023 – 2027</p>
-                        <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-[#18181B] mt-1">Đại học Thương mại (TMU)</h3>
-                        <p class="text-sm font-semibold text-[#881337] mt-0.5">Chuyên ngành Quản trị Thương hiệu</p>
+                        <h3 data-i18n="eduSchool" class="font-editorial text-2xl sm:text-3xl font-bold text-[#18181B] mt-1">Đại học Thương mại (TMU)</h3>
+                        <p data-i18n="eduMajor" class="text-sm font-semibold text-[#881337] mt-0.5">Chuyên ngành Quản trị Thương hiệu</p>
                     </div>
 
                     <div class="grid grid-cols-2 gap-4 pt-4 border-t ed-hairline">
                         <div>
-                            <p class="font-mono-ed text-[10px] uppercase text-stone-500">GPA Tích lũy</p>
+                            <p data-i18n="eduGpaLabel" class="font-mono-ed text-[10px] uppercase text-stone-500">GPA Tích lũy</p>
                             <p class="font-editorial text-3xl font-bold text-[#18181B]">3.56<span class="text-sm font-normal text-stone-400">/4.0</span></p>
                         </div>
                         <div>
-                            <p class="font-mono-ed text-[10px] uppercase text-stone-500">Ngoại ngữ</p>
+                            <p data-i18n="eduLangLabel" class="font-mono-ed text-[10px] uppercase text-stone-500">Ngoại ngữ</p>
                             <p class="font-editorial text-2xl font-bold text-[#14532D] mt-0.5">VSTEP B2</p>
-                            <p class="text-[11px] text-stone-500">6.5/10 • ĐH Bách khoa HN (2026)</p>
+                            <p data-i18n="eduLangDetail" class="text-[11px] text-stone-500">6.5/10 • ĐH Bách khoa HN (2026)</p>
                         </div>
                     </div>
                 </div>
@@ -209,15 +215,15 @@
                 <!-- Right Column -->
                 <div class="md:col-span-7 space-y-5 md:border-l ed-hairline md:pl-8">
                     <div class="space-y-1.5">
-                        <p class="font-mono-ed text-[11px] uppercase tracking-wider text-[#881337] font-semibold">Nghiên cứu khoa học (NCKH)</p>
-                        <p class="text-sm sm:text-base text-stone-700 leading-relaxed">
+                        <p data-i18n="eduResearchTitle" class="font-mono-ed text-[11px] uppercase tracking-wider text-[#881337] font-semibold">Nghiên cứu khoa học (NCKH)</p>
+                        <p data-i18n-html="eduResearchDesc" class="text-sm sm:text-base text-stone-700 leading-relaxed">
                             Công trình nghiên cứu khoa học sinh viên được <strong class="text-[#18181B]">công bố trên Kỷ yếu Hội thảo Khoa học cấp Trường (2026)</strong>, củng cố nền tảng phân tích dữ liệu và hành vi người tiêu dùng.
                         </p>
                     </div>
 
                     <div class="space-y-1.5 pt-4 border-t ed-hairline">
-                        <p class="font-mono-ed text-[11px] uppercase tracking-wider text-[#14532D] font-semibold">Cuộc thi Khởi nghiệp & Chuyên ngành</p>
-                        <p class="text-sm sm:text-base text-stone-700 leading-relaxed">
+                        <p data-i18n="eduCompTitle" class="font-mono-ed text-[11px] uppercase tracking-wider text-[#14532D] font-semibold">Cuộc thi Khởi nghiệp & Chuyên ngành</p>
+                        <p data-i18n-html="eduCompDesc" class="text-sm sm:text-base text-stone-700 leading-relaxed">
                             <strong class="text-[#18181B]">Giải Khuyến khích — Chung kết Cuộc thi "Khởi nghiệp cùng sinh viên TMU 2024"</strong> (dự án ứng dụng <em>MamaCare</em>) cùng 2 lần mang sản phẩm đi thi Startup đạt giải. Tham gia cọ xát tại các cuộc thi chuyên môn: <em>IPChallenge (FTU)</em>, <em>Tầm Nhìn Thương Hiệu (NEU)</em> và <em>S-Maze (FTU2)</em>.
                         </p>
                     </div>
@@ -237,10 +243,10 @@
                 <div class="md:col-span-4 space-y-3">
                     <div class="space-y-1">
                         <h3 class="text-xl font-bold text-[#18181B]">Xôi Xôi</h3>
-                        <p class="text-xs font-mono-ed text-stone-500 uppercase">Mỹ Đình, Hà Nội • F&B</p>
+                        <p data-i18n="expXoiLoc" class="text-xs font-mono-ed text-stone-500 uppercase">Mỹ Đình, Hà Nội • F&B</p>
                         <p class="text-sm font-semibold text-[#881337] pt-1">Content & Social Media Marketing</p>
                     </div>
-                    <figure onclick="openLightbox('assets/Xoi_Xoi_little_cover.jpg', 'Cửa hàng Xôi! Xôi! — Mỹ Đình, Hà Nội')" class="group cursor-pointer max-w-[240px] rounded-md overflow-hidden border ed-hairline bg-white shadow-xs">
+                    <figure onclick="openXoiXoiLightbox()" class="group cursor-pointer max-w-[240px] rounded-md overflow-hidden border ed-hairline bg-white shadow-xs">
                         <img
                             src="assets/Xoi_Xoi_little_cover.jpg"
                             onerror="this.onerror=null; this.src='https://placehold.co/480x300/fef9c3/18181b?text=Xoi+Xoi';"
@@ -250,13 +256,13 @@
                     </figure>
                 </div>
                 <div class="md:col-span-8 space-y-3.5 text-sm sm:text-base text-stone-700 leading-relaxed">
-                    <p>
+                    <p data-i18n-html="expXoiDesc">
                         Trực tiếp vận hành hệ thống nội dung đa kênh cho thương hiệu F&B địa phương: sản xuất video ngắn TikTok & bài viết Facebook thu hút khách hàng mới, thiết kế bộ voucher thúc đẩy chuyển đổi cho 2 chiến dịch cao điểm <strong class="text-[#18181B]">Tết & 8/3</strong>, đồng thời xây dựng nhóm Zalo chăm sóc để tăng tỷ lệ quay lại.
                     </p>
                     <div class="flex flex-wrap items-center gap-2 text-[11px] font-mono-ed text-stone-700 pt-1">
                         <span class="px-2.5 py-1 bg-white border ed-hairline rounded">01. Acquisition (TikTok / FB)</span>
                         <span class="text-stone-400">→</span>
-                        <span class="px-2.5 py-1 bg-white border ed-hairline rounded">02. Conversion (Voucher Tết & 8/3)</span>
+                        <span data-i18n="expFunnel2" class="px-2.5 py-1 bg-white border ed-hairline rounded">02. Conversion (Voucher Tết & 8/3)</span>
                         <span class="text-stone-400">→</span>
                         <span class="px-2.5 py-1 bg-white border ed-hairline rounded">03. Retention (Zalo Community)</span>
                     </div>
@@ -266,33 +272,33 @@
             <!-- Skills & Tools 2-Column Spread -->
             <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pt-2">
                 <div class="md:col-span-6 space-y-4">
-                    <h4 class="text-xs font-mono-ed uppercase tracking-widest font-bold text-[#881337]">Năng lực chuyên môn</h4>
+                    <h4 data-i18n="capTitle" class="text-xs font-mono-ed uppercase tracking-widest font-bold text-[#881337]">Năng lực chuyên môn</h4>
                     <ul class="space-y-2.5 text-sm text-stone-700">
                         <li class="flex items-center justify-between border-b border-stone-200 pb-2">
                             <span class="font-semibold text-[#18181B]">Product Positioning & Go-to-Market</span>
                             <span class="font-mono-ed text-xs text-stone-500">Product MKT</span>
                         </li>
                         <li class="flex items-center justify-between border-b border-stone-200 pb-2">
-                            <span class="font-semibold text-[#18181B]">Chiến lược Thương hiệu & Mở rộng thị trường</span>
+                            <span data-i18n="cap2" class="font-semibold text-[#18181B]">Chiến lược Thương hiệu & Mở rộng thị trường</span>
                             <span class="font-mono-ed text-xs text-stone-500">Brand Strategy</span>
                         </li>
                         <li class="flex items-center justify-between border-b border-stone-200 pb-2">
-                            <span class="font-semibold text-[#18181B]">Digital Marketing, SEO & Landing Page</span>
+                            <span data-i18n="cap3" class="font-semibold text-[#18181B]">Digital Marketing, SEO & Landing Page</span>
                             <span class="font-mono-ed text-xs text-stone-500">SOSTAC / Web</span>
                         </li>
                         <li class="flex items-center justify-between border-b border-stone-200 pb-2">
-                            <span class="font-semibold text-[#18181B]">Nghiên cứu Thị trường & Insight người dùng</span>
-                            <span class="font-mono-ed text-xs text-stone-500">Research / NCKH</span>
+                            <span data-i18n="cap4" class="font-semibold text-[#18181B]">Nghiên cứu Thị trường & Insight người dùng</span>
+                            <span data-i18n="cap4Tag" class="font-mono-ed text-xs text-stone-500">Research / NCKH</span>
                         </li>
                         <li class="flex items-center justify-between pb-1">
-                            <span class="font-semibold text-[#18181B]">Content Marketing & Social Funnel</span>
+                            <span data-i18n="cap5" class="font-semibold text-[#18181B]">Content Marketing & Social Funnel</span>
                             <span class="font-mono-ed text-xs text-stone-500">FB / TikTok / Zalo</span>
                         </li>
                     </ul>
                 </div>
 
                 <div class="md:col-span-6 space-y-4">
-                    <h4 class="text-xs font-mono-ed uppercase tracking-widest font-bold text-[#14532D]">Công cụ thành thạo</h4>
+                    <h4 data-i18n="toolsTitle" class="text-xs font-mono-ed uppercase tracking-widest font-bold text-[#14532D]">Công cụ thành thạo</h4>
                     <div class="flex flex-wrap gap-2.5">
                         <span class="px-3.5 py-2 bg-white border ed-hairline rounded text-sm font-semibold">Adobe Photoshop (Ps) <span class="text-xs font-normal text-stone-500 ml-1">Key Visual / Retouch</span></span>
                         <span class="px-3.5 py-2 bg-white border ed-hairline rounded text-sm font-semibold">CapCut <span class="text-xs font-normal text-stone-500 ml-1">TVC / Reels / TikTok</span></span>
@@ -309,14 +315,14 @@
             <div class="flex flex-wrap items-end justify-between gap-4">
                 <div>
                     <p class="font-mono-ed text-xs uppercase tracking-widest text-[#881337] font-semibold">03 / SELECTED WORKS</p>
-                    <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-[#18181B] mt-1">DỰ ÁN & GIẢI THƯỞNG</h2>
+                    <h2 data-i18n="projectsHeading" class="text-3xl sm:text-4xl font-black tracking-tight text-[#18181B] mt-1">DỰ ÁN & GIẢI THƯỞNG</h2>
                 </div>
 
                 <!-- Filter Pills -->
                 <div class="flex flex-wrap gap-2">
-                    <button onclick="filterProjects('all', this)" class="proj-filter-btn px-4 py-1.5 rounded-full text-xs font-mono-ed font-semibold bg-[#18181B] text-[#FAF8F5] transition">Tất cả (3)</button>
-                    <button onclick="filterProjects('startup', this)" class="proj-filter-btn px-4 py-1.5 rounded-full text-xs font-mono-ed font-semibold border ed-hairline text-stone-600 hover:border-[#18181B] transition">Cuộc thi Startup</button>
-                    <button onclick="filterProjects('course', this)" class="proj-filter-btn px-4 py-1.5 rounded-full text-xs font-mono-ed font-semibold border ed-hairline text-stone-600 hover:border-[#18181B] transition">Dự án Chuyên ngành</button>
+                    <button onclick="filterProjects('all', this)" data-i18n="filterAll" class="proj-filter-btn px-4 py-1.5 rounded-full text-xs font-mono-ed font-semibold bg-[#18181B] text-[#FAF8F5] transition">Tất cả (3)</button>
+                    <button onclick="filterProjects('startup', this)" data-i18n="filterStartup" class="proj-filter-btn px-4 py-1.5 rounded-full text-xs font-mono-ed font-semibold border ed-hairline text-stone-600 hover:border-[#18181B] transition">Cuộc thi Startup</button>
+                    <button onclick="filterProjects('course', this)" data-i18n="filterCourse" class="proj-filter-btn px-4 py-1.5 rounded-full text-xs font-mono-ed font-semibold border ed-hairline text-stone-600 hover:border-[#18181B] transition">Dự án Chuyên ngành</button>
                 </div>
             </div>
 
@@ -333,16 +339,16 @@
                             class="w-full h-full object-cover object-center transition duration-500 group-hover:scale-105"
                         />
                         <div class="absolute inset-x-0 top-0 p-3.5 flex justify-between items-center">
-                            <span class="px-2.5 py-1 bg-[#881337] text-[#FAF8F5] text-[10px] font-mono-ed font-semibold uppercase tracking-wider rounded-sm shadow-sm">🏆 Giải Khuyến khích TMU Startup 2024</span>
+                            <span data-i18n="card1Badge" class="px-2.5 py-1 bg-[#881337] text-[#FAF8F5] text-[10px] font-mono-ed font-semibold uppercase tracking-wider rounded-sm shadow-sm">🏆 Giải Khuyến khích TMU Startup 2024</span>
                             <span class="px-2 py-0.5 bg-white/85 backdrop-blur-sm text-[#18181B] border ed-hairline font-mono-ed text-xs font-semibold rounded-sm">01</span>
                         </div>
                     </div>
                     <div class="space-y-1.5">
                         <div class="flex items-center justify-between gap-2">
-                            <h3 class="text-lg font-bold text-[#18181B] group-hover:text-[#881337] transition">MamaCare — Ứng dụng Chăm sóc Mẹ Bầu</h3>
-                            <span class="text-xs font-mono-ed text-stone-500 group-hover:text-[#881337] shrink-0 whitespace-nowrap">Chi tiết →</span>
+                            <h3 data-i18n="card1Title" class="text-lg font-bold text-[#18181B] group-hover:text-[#881337] transition">MamaCare — Ứng dụng Chăm sóc Mẹ Bầu</h3>
+                            <span data-i18n="cardDetails" class="text-xs font-mono-ed text-stone-500 group-hover:text-[#881337] shrink-0 whitespace-nowrap">Chi tiết →</span>
                         </div>
-                        <p class="text-sm text-stone-600 line-clamp-2">Thiết kế trải nghiệm sản phẩm toàn diện (Theo dõi thai kỳ, Nhật ký sức khỏe, Thực đơn AI, Chatbot Vivian & Cộng đồng mẹ bầu), đạt giải tại Chung kết Khởi nghiệp TMU 2024.</p>
+                        <p data-i18n="card1Desc" class="text-sm text-stone-600 line-clamp-2">Thiết kế trải nghiệm sản phẩm toàn diện (Theo dõi thai kỳ, Nhật ký sức khỏe, Thực đơn AI, Chatbot Vivian & Cộng đồng mẹ bầu), đạt giải tại Chung kết Khởi nghiệp TMU 2024.</p>
                     </div>
                 </article>
 
@@ -362,12 +368,12 @@
                     </div>
                     <div class="space-y-1.5">
                         <div class="flex items-center justify-between gap-2">
-                            <h3 class="text-lg font-bold text-[#18181B] group-hover:text-[#14532D] transition">Bước Việt — Website & Chiến lược Sản phẩm Số</h3>
-                            <a href="https://oanh61205-collab.github.io/buoc-viet/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="text-xs font-mono-ed font-semibold text-[#14532D] underline underline-offset-4 hover:text-[#881337] shrink-0">
+                            <h3 data-i18n="card2Title" class="text-lg font-bold text-[#18181B] group-hover:text-[#14532D] transition">Bước Việt — Website & Chiến lược Sản phẩm Số</h3>
+                            <a href="https://oanh61205-collab.github.io/buoc-viet/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" data-i18n="card2Link" class="text-xs font-mono-ed font-semibold text-[#14532D] underline underline-offset-4 hover:text-[#881337] shrink-0 whitespace-nowrap">
                                 Mở Web ↗
                             </a>
                         </div>
-                        <p class="text-sm text-stone-600 line-clamp-2">Xây dựng Product Knowledge Base, hành trình trải nghiệm 4 điểm chạm và trực tiếp phát hành website song ngữ Việt–Anh tối ưu SEO cho tour trekking Chiêu Lầu Thi.</p>
+                        <p data-i18n="card2Desc" class="text-sm text-stone-600 line-clamp-2">Xây dựng Product Knowledge Base, hành trình trải nghiệm 4 điểm chạm và trực tiếp phát hành website song ngữ Việt–Anh tối ưu SEO cho tour trekking Chiêu Lầu Thi.</p>
                     </div>
                 </article>
 
@@ -387,10 +393,10 @@
                     </div>
                     <div class="space-y-1.5">
                         <div class="flex items-center justify-between gap-2">
-                            <h3 class="text-lg font-bold text-[#18181B] group-hover:text-[#14532D] transition">Phúc Long đến Bangkok — Chiến lược & TVC</h3>
-                            <span class="text-xs font-mono-ed text-stone-500 group-hover:text-[#14532D] shrink-0 whitespace-nowrap">Chi tiết →</span>
+                            <h3 data-i18n="card3Title" class="text-lg font-bold text-[#18181B] group-hover:text-[#14532D] transition">Phúc Long đến Bangkok — Chiến lược & TVC</h3>
+                            <span data-i18n="cardDetails" class="text-xs font-mono-ed text-stone-500 group-hover:text-[#14532D] shrink-0 whitespace-nowrap">Chi tiết →</span>
                         </div>
-                        <p class="text-sm text-stone-600 line-clamp-2">Chiến lược liên doanh 49/51 thâm nhập thị trường trà 750+ triệu USD tại Thái Lan, thiết kế bao bì Nón Quai Thao – Songkran/Yi Peng và chuỗi TVC hài hước phong cách Thái.</p>
+                        <p data-i18n="card3Desc" class="text-sm text-stone-600 line-clamp-2">Chiến lược liên doanh 49/51 thâm nhập thị trường trà 750+ triệu USD tại Thái Lan, thiết kế bao bì Nón Quai Thao – Songkran/Yi Peng và chuỗi TVC hài hước phong cách Thái.</p>
                     </div>
                 </article>
             </div>
@@ -404,13 +410,13 @@
                     <h2 class="text-5xl sm:text-7xl font-black tracking-tighter leading-[0.92] text-[#18181B]">
                         LET’S WORK<br /><span class="text-[#881337]">TOGETHER.</span>
                     </h2>
-                    <p class="text-sm text-stone-600 max-w-lg pt-1">
+                    <p data-i18n="footerSubtitle" class="text-sm text-stone-600 max-w-lg pt-1">
                         Sẵn sàng trao đổi về cơ hội Thực tập sinh / Fresher trong mảng Product Marketing, Brand Marketing hoặc Growth.
                     </p>
                 </div>
 
                 <div class="md:col-span-4 flex flex-col md:items-end gap-3">
-                    <a href="mailto:oanh61205@gmail.com" class="px-6 py-3 rounded-md bg-[#18181B] text-[#FAF8F5] text-xs font-mono-ed font-semibold hover:bg-[#881337] transition text-center">
+                    <a href="mailto:oanh61205@gmail.com" data-i18n="footerCtaEmail" class="px-6 py-3 rounded-md bg-[#18181B] text-[#FAF8F5] text-xs font-mono-ed font-semibold hover:bg-[#881337] transition text-center">
                         GỬI EMAIL TRAO ĐỔI ↗
                     </a>
                 </div>
@@ -420,10 +426,10 @@
                 <div class="flex flex-wrap items-center gap-6 font-mono-ed text-xs sm:text-sm">
                     <button onclick="copyEmail('oanh61205@gmail.com')" class="hover:text-[#881337] underline underline-offset-4 transition">oanh61205@gmail.com</button>
                     <a href="https://www.linkedin.com/in/oanh-bùi-thị-683329217/" target="_blank" rel="noopener noreferrer" class="hover:text-[#881337] underline underline-offset-4 transition">LinkedIn ↗</a>
-                    <a href="https://oanh61205-collab.github.io/buoc-viet/" target="_blank" rel="noopener noreferrer" class="hover:text-[#14532D] underline underline-offset-4 transition">Bước Việt Web ↗</a>
-                    <a href="assets/CV_Bui_Thi_Oanh.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-[#14532D] underline underline-offset-4 font-semibold transition">Tải CV (PDF) ↓</a>
+                    <a href="https://oanh61205-collab.github.io/buoc-viet/" target="_blank" rel="noopener noreferrer" data-i18n="footerBuocViet" class="hover:text-[#14532D] underline underline-offset-4 transition">Bước Việt Web ↗</a>
+                    <a href="assets/CV_Bui_Thi_Oanh.pdf" target="_blank" rel="noopener noreferrer" data-i18n="footerDownloadCV" class="hover:text-[#14532D] underline underline-offset-4 font-semibold transition">Tải CV (PDF) ↓</a>
                 </div>
-                <span class="text-xs font-mono-ed text-stone-400">© 2026 Bùi Thị Oanh</span>
+                <span data-i18n="footerCopyright" class="text-xs font-mono-ed text-stone-400">© 2026 Bùi Thị Oanh</span>
             </div>
         </footer>
     </main>
@@ -439,7 +445,7 @@
             </div>
             <div id="modal-content" class="p-6 sm:p-8 overflow-y-auto space-y-6"></div>
             <div class="px-6 py-3.5 border-t ed-hairline bg-white flex justify-end">
-                <button onclick="closeProjectModal()" class="px-5 py-2 rounded-md bg-[#18181B] text-[#FAF8F5] text-xs font-mono-ed font-semibold hover:bg-[#881337] transition">Đóng lại</button>
+                <button onclick="closeProjectModal()" data-i18n="modalClose" class="px-5 py-2 rounded-md bg-[#18181B] text-[#FAF8F5] text-xs font-mono-ed font-semibold hover:bg-[#881337] transition">Đóng lại</button>
             </div>
         </div>
     </div>
@@ -449,7 +455,7 @@
     ========================================================= -->
     <div id="lightbox-modal" onclick="if(event.target === this) closeLightbox()" class="fixed inset-0 z-[60] bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4">
         <div class="relative max-w-4xl w-full flex flex-col items-center gap-3 animate-fade-up">
-            <button onclick="closeLightbox()" class="self-end px-3 py-1.5 rounded bg-white text-[#18181B] text-xs font-mono-ed font-bold hover:bg-stone-200 transition">Đóng ×</button>
+            <button onclick="closeLightbox()" data-i18n="lightboxClose" class="self-end px-3 py-1.5 rounded bg-white text-[#18181B] text-xs font-mono-ed font-bold hover:bg-stone-200 transition">Đóng ×</button>
             <img id="lightbox-img" src="" alt="Preview" class="max-h-[80vh] w-auto object-contain rounded border border-white/20 shadow-2xl bg-white" />
             <p id="lightbox-caption" class="text-xs font-mono-ed text-stone-200"></p>
         </div>
@@ -459,97 +465,361 @@
     <div id="toast-area" class="fixed bottom-5 right-5 z-[70] flex flex-col gap-2 pointer-events-none"></div>
 
     <!-- =========================================================
-         JAVASCRIPT ĐIỀU KHIỂN CASE STUDIES & TƯƠNG TÁC
+         JAVASCRIPT ĐIỀU KHIỂN SONG NGỮ (VI / EN), CASE STUDIES & TƯƠNG TÁC
     ========================================================= -->
     <script>
         // =========================================================
-        // 1. DỮ LIỆU CHI TIẾT CÁC DỰ ÁN (CASE STUDIES)
+        // 1. TỪ ĐIỂN SONG NGỮ (VI / EN)
         // =========================================================
-        const projectsData = {
-            mamacare: {
-                tag: 'CUỘC THI STARTUP • 🏆 GIẢI KHUYẾN KHÍCH TMU 2024',
-                title: 'MamaCare — Ứng dụng Chăm sóc Mẹ Bầu Toàn diện',
-                subtitle: 'Chung kết “Khởi nghiệp cùng sinh viên TMU 2024” • Product & Go-to-Market',
-                metrics: [
-                    { label: 'Thành tích', value: 'Giải Khuyến khích (Chung kết)' },
-                    { label: 'Định vị', value: 'Chạm nhẹ, mẹ khỏe bé an' },
-                    { label: 'Sản phẩm', value: 'App Prototype & Video Intro' }
-                ],
-                problem: 'Mẹ bầu lần đầu thường lo lắng trước lượng thông tin sức khỏe phân mảnh, dễ quên lịch khám/tiêm phòng và thiếu thực đơn dinh dưỡng cá nhân hóa theo từng tuần thai.',
-                approach: 'Định hình trải nghiệm ứng dụng tất-cả-trong-một: Theo dõi thai kỳ & chỉ số sức khỏe, Nhật ký của mẹ, Thực đơn cá nhân hóa cùng AI, Chatbot tư vấn Vivian & Cộng đồng mẹ bầu. Xây dựng kế hoạch Go-to-Market và video giới thiệu sản phẩm.',
-                impact: 'Xuất sắc tiến vào Chung kết và đạt Giải Khuyến khích tại Cuộc thi “Khởi nghiệp cùng sinh viên TMU 2024”, được hội đồng giám khảo đánh giá cao tính nhân văn và độ hoàn thiện trải nghiệm sản phẩm.',
-                gallery: [
-                    {
-                        src: 'assets/startup-award-2024.jpg',
-                        fallback: 'https://placehold.co/800x500/fff1f2/881337?text=Giai+Khuyen+Khich+TMU+Startup+2024',
-                        caption: 'Nhận Giải Khuyến khích tại Chung kết Khởi nghiệp TMU 2024'
-                    },
-                    {
-                        src: 'assets/startup-team-2024.jpg',
-                        fallback: 'https://placehold.co/800x500/fce7f3/881337?text=Doi+Thi+MamaCare+-+Chung+Ket+TMU+2024',
-                        caption: 'Đội thi MamaCare tại Hội trường H1 — Đêm Chung kết TMU Startup'
-                    }
-                ],
-                video: 'assets/mamacare-intro.mp4',
-                videoCaption: 'Video giới thiệu tính năng ứng dụng MamaCare (20s)',
-                primaryLink: '',
-                primaryLinkLabel: ''
+        let currentLang = 'vi';
+        let currentModalKey = null;
+
+        const uiCopy = {
+            vi: {
+                pageTitle: 'Bùi Thị Oanh — Product Marketing Portfolio',
+                brandName: 'BÙI THỊ OANH',
+                navEducation: 'Học vấn',
+                navExperience: 'Kinh nghiệm',
+                navProjects: 'Dự án',
+                navContact: 'Liên hệ',
+                navDownloadCV: 'TẢI CV ↓',
+                heroName: 'Bùi Thị Oanh',
+                heroBio1: 'Sinh viên chuyên ngành <strong class="text-[#18181B]">Quản trị Thương hiệu</strong> tại Đại học Thương mại với định hướng phát triển chuyên sâu trong mảng <strong class="text-[#18181B]">Product Marketing</strong>. Mình tập trung kết nối nghiên cứu người dùng, định vị giá trị sản phẩm và chiến lược Go-to-Market để chuyển hóa tính năng thành thông điệp thuyết phục, tạo tăng trưởng bền vững cho sản phẩm.',
+                heroBio2: 'Có nền tảng tư duy chiến lược bài bản qua các dự án thực tế (ứng dụng chăm sóc mẹ bầu <em>MamaCare</em>, chiến lược thâm nhập thị trường quốc tế <em>Phúc Long</em>, sản phẩm số <em>Bước Việt</em>) kết hợp khả năng trực tiếp triển khai nội dung, thiết kế ấn phẩm truyền thông và vận hành phễu khách hàng đa kênh.',
+                heroCtaProjects: 'KHÁM PHÁ DỰ ÁN →',
+                heroCtaContact: 'LIÊN HỆ TRAO ĐỔI',
+                highlightGpa: 'GPA Tích lũy / 4.0 (TMU)',
+                highlightAward: 'Giải Khuyến khích Startup TMU',
+                highlightProjects: 'Dự án Sản phẩm & Thương hiệu',
+                portraitCaption: 'FIG. 01 — BÙI THỊ OANH',
+                eduSchool: 'Đại học Thương mại (TMU)',
+                eduMajor: 'Chuyên ngành Quản trị Thương hiệu',
+                eduGpaLabel: 'GPA Tích lũy',
+                eduLangLabel: 'Ngoại ngữ',
+                eduLangDetail: '6.5/10 • ĐH Bách khoa HN (2026)',
+                eduResearchTitle: 'Nghiên cứu khoa học (NCKH)',
+                eduResearchDesc: 'Công trình nghiên cứu khoa học sinh viên được <strong class="text-[#18181B]">công bố trên Kỷ yếu Hội thảo Khoa học cấp Trường (2026)</strong>, củng cố nền tảng phân tích dữ liệu và hành vi người tiêu dùng.',
+                eduCompTitle: 'Cuộc thi Khởi nghiệp & Chuyên ngành',
+                eduCompDesc: '<strong class="text-[#18181B]">Giải Khuyến khích — Chung kết Cuộc thi "Khởi nghiệp cùng sinh viên TMU 2024"</strong> (dự án ứng dụng <em>MamaCare</em>) cùng 2 lần mang sản phẩm đi thi Startup đạt giải. Tham gia cọ xát tại các cuộc thi chuyên môn: <em>IPChallenge (FTU)</em>, <em>Tầm Nhìn Thương Hiệu (NEU)</em> và <em>S-Maze (FTU2)</em>.',
+                expXoiLoc: 'Mỹ Đình, Hà Nội • F&B',
+                expXoiCaption: 'Cửa hàng Xôi! Xôi! — Mỹ Đình, Hà Nội',
+                expXoiDesc: 'Trực tiếp vận hành hệ thống nội dung đa kênh cho thương hiệu F&B địa phương: sản xuất video ngắn TikTok & bài viết Facebook thu hút khách hàng mới, thiết kế bộ voucher thúc đẩy chuyển đổi cho 2 chiến dịch cao điểm <strong class="text-[#18181B]">Tết & 8/3</strong>, đồng thời xây dựng nhóm Zalo chăm sóc để tăng tỷ lệ quay lại.',
+                expFunnel2: '02. Conversion (Voucher Tết & 8/3)',
+                capTitle: 'Năng lực chuyên môn',
+                cap2: 'Chiến lược Thương hiệu & Mở rộng thị trường',
+                cap3: 'Digital Marketing, SEO & Landing Page',
+                cap4: 'Nghiên cứu Thị trường & Insight người dùng',
+                cap4Tag: 'Research / NCKH',
+                cap5: 'Content Marketing & Social Funnel',
+                toolsTitle: 'Công cụ thành thạo',
+                projectsHeading: 'DỰ ÁN & GIẢI THƯỞNG',
+                filterAll: 'Tất cả (3)',
+                filterStartup: 'Cuộc thi Startup',
+                filterCourse: 'Dự án Chuyên ngành',
+                card1Badge: '🏆 Giải Khuyến khích TMU Startup 2024',
+                card1Title: 'MamaCare — Ứng dụng Chăm sóc Mẹ Bầu',
+                card1Desc: 'Thiết kế trải nghiệm sản phẩm toàn diện (Theo dõi thai kỳ, Nhật ký sức khỏe, Thực đơn AI, Chatbot Vivian & Cộng đồng mẹ bầu), đạt giải tại Chung kết Khởi nghiệp TMU 2024.',
+                card2Title: 'Bước Việt — Website & Chiến lược Sản phẩm Số',
+                card2Link: 'Mở Web ↗',
+                card2Desc: 'Xây dựng Product Knowledge Base, hành trình trải nghiệm 4 điểm chạm và trực tiếp phát hành website song ngữ Việt–Anh tối ưu SEO cho tour trekking Chiêu Lầu Thi.',
+                card3Title: 'Phúc Long đến Bangkok — Chiến lược & TVC',
+                card3Desc: 'Chiến lược liên doanh 49/51 thâm nhập thị trường trà 750+ triệu USD tại Thái Lan, thiết kế bao bì Nón Quai Thao – Songkran/Yi Peng và chuỗi TVC hài hước phong cách Thái.',
+                cardDetails: 'Chi tiết →',
+                footerSubtitle: 'Sẵn sàng trao đổi về cơ hội Thực tập sinh / Fresher trong mảng Product Marketing, Brand Marketing hoặc Growth.',
+                footerCtaEmail: 'GỬI EMAIL TRAO ĐỔI ↗',
+                footerBuocViet: 'Bước Việt Web ↗',
+                footerDownloadCV: 'Tải CV (PDF) ↓',
+                footerCopyright: '© 2026 Bùi Thị Oanh',
+                modalClose: 'Đóng lại',
+                lightboxClose: 'Đóng ×',
+                modalProblem: '01. Bài toán & Bối cảnh (Problem)',
+                modalApproach: '02. Chiến lược & Thực thi (Approach)',
+                modalImpact: '03. Kết quả & Giá trị (Impact)',
+                modalGalleryTitle: 'Hình ảnh thực tế',
+                modalVideoTitle: 'Video sản phẩm / TVC',
+                videoFallback: 'Trình duyệt của bạn không hỗ trợ phát video trực tiếp.',
+                toastCopied: '📋 Đã sao chép email: '
             },
-            buocviet: {
-                tag: 'DIGITAL MARKETING • LIVE WEBSITE',
-                title: 'Bước Việt — Nấc Thang Thứ Chín (Tour Trekking 3N2Đ)',
-                subtitle: 'Dòng sản phẩm Cloud Hunter • Chiêu Lầu Thi (~2.402 m), Hoàng Su Phì',
-                metrics: [
-                    { label: 'Sản phẩm', value: 'Website Song ngữ VI – EN' },
-                    { label: 'Tối ưu', value: 'SEO Journal & Bản đồ tương tác' },
-                    { label: 'Định vị', value: 'Đi để hiểu – Khám phá – Lắng lại' }
-                ],
-                problem: 'Khách hàng trẻ 25–44 tuổi tìm kiếm trải nghiệm trekking có tổ chức, minh bạch thông tin an toàn thay vì các tour chạy theo check-in đại trà.',
-                approach: 'Xây dựng bộ Product Knowledge Base, thiết kế hành trình 4 điểm chạm đặc trưng (Cloud Passport, Cloud Moment, Silent Forest, No Phone 60 Minutes) và trực tiếp phát hành website giới thiệu sản phẩm chuẩn SEO có bản đồ chặng tương tác & bộ bài viết nhật ký.',
-                impact: 'Hoàn thiện trọn vẹn từ chiến lược định vị sản phẩm đến kênh chuyển đổi số chạy thực tế trên GitHub Pages, sẵn sàng phục vụ cả tệp khách nội địa và quốc tế.',
-                gallery: [
-                    {
-                        src: 'assets/buocviet-cover.jpg',
-                        fallback: 'https://placehold.co/800x500/1f3d31/fbf9f4?text=Website+Buoc+Viet+-+Nac+Thang+Thu+Chin',
-                        caption: 'Trang chủ Website Bước Việt — Nấc Thang Thứ Chín (Song ngữ VI–EN)'
-                    }
-                ],
-                primaryLink: 'https://oanh61205-collab.github.io/buoc-viet/',
-                primaryLinkLabel: '🌐 Trải nghiệm Website Bước Việt ↗'
-            },
-            phuclong: {
-                tag: 'BRAND STRATEGY • MARKET ENTRY THAILAND',
-                title: 'Phúc Long đến Bangkok — “Have a Sip”',
-                subtitle: 'Quản trị Thương hiệu 2 (TMU) • Chiến lược Thâm nhập Thị trường & Chuỗi TVC',
-                metrics: [
-                    { label: 'Quy mô thị trường', value: '750+ triệu USD / năm (Thái Lan)' },
-                    { label: 'Mô hình gia nhập', value: 'Liên doanh 49% PL – 51% Đối tác' },
-                    { label: 'Ngân sách 6 tháng', value: '8,42 triệu THB (MKT 4,60 tr)' }
-                ],
-                problem: 'Thị trường trà pha chế Thái Lan cực kỳ cạnh tranh với 31.000+ cửa hàng và thuế đường khắt khe, đòi hỏi thương hiệu Việt phải có định vị khác biệt thay vì đua giá rẻ.',
-                approach: 'Định vị “Di sản trà Việt hiện đại” (80–135 THB/ly) nhắm tới Gen Z & văn phòng khu vực Siam/Pathum Wan. Đề xuất bản địa hóa tinh tế (Ôlong Xôi Xoài, Siam Pandan, cốc vạch ngọt 0–100%, quai xách Nón Quai Thao, đai cốc lễ hội Songkran & Yi Peng) cùng chuỗi TVC hài hước phong cách Thái “Đậm — Không ai dám từ chối”.',
-                impact: 'Xây dựng bản kế hoạch chiến lược, lộ trình KPI 6 tháng – 3 năm và trực tiếp sản xuất chuỗi TVC song ngữ Thái–Việt thể hiện rõ cá tính thương hiệu.',
-                gallery: [
-                    {
-                        src: 'assets/phuclong-packaging.jpg',
-                        fallback: 'https://placehold.co/800x500/ecfdf5/14532d?text=Bao+bi+Phuc+Long+x+Bangkok',
-                        caption: 'Ý tưởng bao bì bản địa hóa: Quai xách Nón Quai Thao & Đai cốc lễ hội Thái'
-                    },
-                    {
-                        src: 'assets/phuclong-strategy.jpg',
-                        fallback: 'https://placehold.co/800x500/ecfdf5/14532d?text=Chien+luoc+Phuc+Long+den+Bangkok',
-                        caption: 'Tóm lược chiến lược & mô hình liên doanh 49/51 thâm nhập thị trường Thái Lan'
-                    }
-                ],
-                video: 'assets/phuclong-tvc.mp4',
-                videoCaption: 'Chuỗi TVC Phúc Long tại Thái Lan — “Đậm, không ai dám từ chối”',
-                primaryLink: 'assets/phuclong-bangkok.pdf',
-                primaryLinkLabel: '📑 Mở bản tóm lược chiến lược (PDF) ↗'
+            en: {
+                pageTitle: 'Bui Thi Oanh — Product Marketing Portfolio',
+                brandName: 'BUI THI OANH',
+                navEducation: 'Education',
+                navExperience: 'Experience',
+                navProjects: 'Projects',
+                navContact: 'Contact',
+                navDownloadCV: 'DOWNLOAD CV ↓',
+                heroName: 'Bui Thi Oanh',
+                heroBio1: 'Brand Management undergraduate at <strong class="text-[#18181B]">Thuongmai University (TMU)</strong> with a clear focus on <strong class="text-[#18181B]">Product Marketing</strong>. I connect user research, product positioning, and Go-to-Market strategy to turn features into compelling value narratives that drive sustainable growth.',
+                heroBio2: 'Grounded in strategic thinking across hands-on case studies (<em>MamaCare</em> maternal care app, <em>Phúc Long</em> Thailand market-entry strategy, and <em>Bước Việt</em> digital product), paired with end-to-end execution across content production, visual assets, and multi-channel customer funnels.',
+                heroCtaProjects: 'EXPLORE PROJECTS →',
+                heroCtaContact: 'GET IN TOUCH',
+                highlightGpa: 'Cumulative GPA / 4.0 (TMU)',
+                highlightAward: 'Consolation Prize, TMU Startup',
+                highlightProjects: 'Product & Brand Case Studies',
+                portraitCaption: 'FIG. 01 — BUI THI OANH',
+                eduSchool: 'Thuongmai University (TMU)',
+                eduMajor: 'Major in Brand Management',
+                eduGpaLabel: 'Cumulative GPA',
+                eduLangLabel: 'English Proficiency',
+                eduLangDetail: '6.5/10 • HUST (2026)',
+                eduResearchTitle: 'Academic Research',
+                eduResearchDesc: 'Student research paper <strong class="text-[#18181B]">published in the University Scientific Conference Proceedings (2026)</strong>, strengthening data analysis and consumer behavior foundations.',
+                eduCompTitle: 'Startup & Industry Competitions',
+                eduCompDesc: '<strong class="text-[#18181B]">Consolation Prize — Finalist, “TMU Student Startup Competition 2024”</strong> (<em>MamaCare</em> app), with two award-winning startup pitches. Competed in specialized business and branding contests including <em>IPChallenge (FTU)</em>, <em>Brand Vision (NEU)</em>, and <em>S-Maze (FTU2)</em>.',
+                expXoiLoc: 'My Dinh, Hanoi • F&B',
+                expXoiCaption: 'Xôi! Xôi! Storefront — My Dinh, Hanoi',
+                expXoiDesc: 'Managed multi-channel content operations for a local F&B brand: produced short-form TikTok videos and Facebook posts to acquire new customers, designed promotional voucher packs for two peak seasonal campaigns (<strong class="text-[#18181B]">Tết & March 8</strong>), and built a Zalo customer community to drive repeat purchases.',
+                expFunnel2: '02. Conversion (Tết & Mar 8 Vouchers)',
+                capTitle: 'Core Capabilities',
+                cap2: 'Brand Strategy & Market Expansion',
+                cap3: 'Digital Marketing, SEO & Landing Pages',
+                cap4: 'Market Research & User Insights',
+                cap4Tag: 'Research',
+                cap5: 'Content Marketing & Social Funnels',
+                toolsTitle: 'Tools & Stack',
+                projectsHeading: 'PROJECTS & AWARDS',
+                filterAll: 'All (3)',
+                filterStartup: 'Startup Competition',
+                filterCourse: 'Academic Projects',
+                card1Badge: '🏆 Consolation Prize — TMU Startup 2024',
+                card1Title: 'MamaCare — Maternal Care Mobile App',
+                card1Desc: 'Designed an end-to-end pregnancy care product experience (pregnancy tracker, health journal, AI meal plans, Vivian chatbot & mom community), awarded at TMU Startup Finals 2024.',
+                card2Title: 'Bước Việt — Digital Product Strategy & Live Website',
+                card2Link: 'Live Site ↗',
+                card2Desc: 'Built a Product Knowledge Base, 4-touchpoint customer journey, and launched an SEO-optimized bilingual (VI–EN) website for the Chiêu Lầu Thi trekking experience.',
+                card3Title: 'Phúc Long in Bangkok — Market Entry & TVC Series',
+                card3Desc: 'Developed a 49/51 joint-venture strategy to enter Thailand’s $750M+ brewed tea market, localized Nón Quai Thao & Songkran/Yi Peng packaging, and produced Thai-style comedic TVCs.',
+                cardDetails: 'Details →',
+                footerSubtitle: 'Open to Internship / Fresher opportunities in Product Marketing, Brand Marketing, or Growth.',
+                footerCtaEmail: 'SEND AN EMAIL ↗',
+                footerBuocViet: 'Bước Việt Live Site ↗',
+                footerDownloadCV: 'Download CV (PDF) ↓',
+                footerCopyright: '© 2026 Bui Thi Oanh',
+                modalClose: 'Close',
+                lightboxClose: 'Close ×',
+                modalProblem: '01. Problem & Context',
+                modalApproach: '02. Strategy & Execution',
+                modalImpact: '03. Impact & Outcomes',
+                modalGalleryTitle: 'Project Gallery',
+                modalVideoTitle: 'Product Video / TVC',
+                videoFallback: 'Your browser does not support direct HTML5 video playback.',
+                toastCopied: '📋 Email copied: '
             }
         };
 
         // =========================================================
-        // 2. LỌC DỰ ÁN & MODAL CASE STUDY
+        // 2. DỮ LIỆU CHI TIẾT CÁC DỰ ÁN (SONG NGỮ VI / EN)
+        // =========================================================
+        const projectsData = {
+            vi: {
+                mamacare: {
+                    tag: 'CUỘC THI STARTUP • 🏆 GIẢI KHUYẾN KHÍCH TMU 2024',
+                    title: 'MamaCare — Ứng dụng Chăm sóc Mẹ Bầu Toàn diện',
+                    subtitle: 'Chung kết “Khởi nghiệp cùng sinh viên TMU 2024” • Product & Go-to-Market',
+                    metrics: [
+                        { label: 'Thành tích', value: 'Giải Khuyến khích (Chung kết)' },
+                        { label: 'Định vị', value: 'Chạm nhẹ, mẹ khỏe bé an' },
+                        { label: 'Sản phẩm', value: 'App Prototype & Video Intro' }
+                    ],
+                    problem: 'Mẹ bầu lần đầu thường lo lắng trước lượng thông tin sức khỏe phân mảnh, dễ quên lịch khám/tiêm phòng và thiếu thực đơn dinh dưỡng cá nhân hóa theo từng tuần thai.',
+                    approach: 'Định hình trải nghiệm ứng dụng tất-cả-trong-một: Theo dõi thai kỳ & chỉ số sức khỏe, Nhật ký của mẹ, Thực đơn cá nhân hóa cùng AI, Chatbot tư vấn Vivian & Cộng đồng mẹ bầu. Xây dựng kế hoạch Go-to-Market và video giới thiệu sản phẩm.',
+                    impact: 'Xuất sắc tiến vào Chung kết và đạt Giải Khuyến khích tại Cuộc thi “Khởi nghiệp cùng sinh viên TMU 2024”, được hội đồng giám khảo đánh giá cao tính nhân văn và độ hoàn thiện trải nghiệm sản phẩm.',
+                    gallery: [
+                        {
+                            src: 'assets/startup-award-2024.jpg',
+                            fallback: 'https://placehold.co/800x500/fff1f2/881337?text=Giai+Khuyen+Khich+TMU+Startup+2024',
+                            caption: 'Nhận Giải Khuyến khích tại Chung kết Khởi nghiệp TMU 2024'
+                        },
+                        {
+                            src: 'assets/startup-team-2024.jpg',
+                            fallback: 'https://placehold.co/800x500/fce7f3/881337?text=Doi+Thi+MamaCare+-+Chung+Ket+TMU+2024',
+                            caption: 'Đội thi MamaCare tại Hội trường H1 — Đêm Chung kết TMU Startup'
+                        }
+                    ],
+                    video: 'assets/mamacare-intro.mp4',
+                    videoCaption: 'Video giới thiệu tính năng ứng dụng MamaCare (20s)',
+                    primaryLink: '',
+                    primaryLinkLabel: ''
+                },
+                buocviet: {
+                    tag: 'DIGITAL MARKETING • LIVE WEBSITE',
+                    title: 'Bước Việt — Nấc Thang Thứ Chín (Tour Trekking 3N2Đ)',
+                    subtitle: 'Dòng sản phẩm Cloud Hunter • Chiêu Lầu Thi (~2.402 m), Hoàng Su Phì',
+                    metrics: [
+                        { label: 'Sản phẩm', value: 'Website Song ngữ VI – EN' },
+                        { label: 'Tối ưu', value: 'SEO Journal & Bản đồ tương tác' },
+                        { label: 'Định vị', value: 'Đi để hiểu – Khám phá – Lắng lại' }
+                    ],
+                    problem: 'Khách hàng trẻ 25–44 tuổi tìm kiếm trải nghiệm trekking có tổ chức, minh bạch thông tin an toàn thay vì các tour chạy theo check-in đại trà.',
+                    approach: 'Xây dựng bộ Product Knowledge Base, thiết kế hành trình 4 điểm chạm đặc trưng (Cloud Passport, Cloud Moment, Silent Forest, No Phone 60 Minutes) và trực tiếp phát hành website giới thiệu sản phẩm chuẩn SEO có bản đồ chặng tương tác & bộ bài viết nhật ký.',
+                    impact: 'Hoàn thiện trọn vẹn từ chiến lược định vị sản phẩm đến kênh chuyển đổi số chạy thực tế trên GitHub Pages, sẵn sàng phục vụ cả tệp khách nội địa và quốc tế.',
+                    gallery: [
+                        {
+                            src: 'assets/buocviet-cover.jpg',
+                            fallback: 'https://placehold.co/800x500/1f3d31/fbf9f4?text=Website+Buoc+Viet+-+Nac+Thang+Thu+Chin',
+                            caption: 'Trang chủ Website Bước Việt — Nấc Thang Thứ Chín (Song ngữ VI–EN)'
+                        }
+                    ],
+                    primaryLink: 'https://oanh61205-collab.github.io/buoc-viet/',
+                    primaryLinkLabel: '🌐 Trải nghiệm Website Bước Việt ↗'
+                },
+                phuclong: {
+                    tag: 'BRAND STRATEGY • MARKET ENTRY THAILAND',
+                    title: 'Phúc Long đến Bangkok — “Have a Sip”',
+                    subtitle: 'Quản trị Thương hiệu 2 (TMU) • Chiến lược Thâm nhập Thị trường & Chuỗi TVC',
+                    metrics: [
+                        { label: 'Quy mô thị trường', value: '750+ triệu USD / năm (Thái Lan)' },
+                        { label: 'Mô hình gia nhập', value: 'Liên doanh 49% PL – 51% Đối tác' },
+                        { label: 'Ngân sách 6 tháng', value: '8,42 triệu THB (MKT 4,60 tr)' }
+                    ],
+                    problem: 'Thị trường trà pha chế Thái Lan cực kỳ cạnh tranh với 31.000+ cửa hàng và thuế đường khắt khe, đòi hỏi thương hiệu Việt phải có định vị khác biệt thay vì đua giá rẻ.',
+                    approach: 'Định vị “Di sản trà Việt hiện đại” (80–135 THB/ly) nhắm tới Gen Z & văn phòng khu vực Siam/Pathum Wan. Đề xuất bản địa hóa tinh tế (Ôlong Xôi Xoài, Siam Pandan, cốc vạch ngọt 0–100%, quai xách Nón Quai Thao, đai cốc lễ hội Songkran & Yi Peng) cùng chuỗi TVC hài hước phong cách Thái “Đậm — Không ai dám từ chối”.',
+                    impact: 'Xây dựng bản kế hoạch chiến lược, lộ trình KPI 6 tháng – 3 năm và trực tiếp sản xuất chuỗi TVC song ngữ Thái–Việt thể hiện rõ cá tính thương hiệu.',
+                    gallery: [
+                        {
+                            src: 'assets/phuclong-packaging.jpg',
+                            fallback: 'https://placehold.co/800x500/ecfdf5/14532d?text=Bao+bi+Phuc+Long+x+Bangkok',
+                            caption: 'Ý tưởng bao bì bản địa hóa: Quai xách Nón Quai Thao & Đai cốc lễ hội Thái'
+                        },
+                        {
+                            src: 'assets/phuclong-strategy.jpg',
+                            fallback: 'https://placehold.co/800x500/ecfdf5/14532d?text=Chien+luoc+Phuc+Long+den+Bangkok',
+                            caption: 'Tóm lược chiến lược & mô hình liên doanh 49/51 thâm nhập thị trường Thái Lan'
+                        }
+                    ],
+                    video: 'assets/phuclong-tvc.mp4',
+                    videoCaption: 'Chuỗi TVC Phúc Long tại Thái Lan — “Đậm, không ai dám từ chối”',
+                    primaryLink: 'assets/phuclong-bangkok.pdf',
+                    primaryLinkLabel: '📑 Mở bản tóm lược chiến lược (PDF) ↗'
+                }
+            },
+            en: {
+                mamacare: {
+                    tag: 'STARTUP COMPETITION • 🏆 CONSOLATION PRIZE TMU 2024',
+                    title: 'MamaCare — Holistic Maternal Care App',
+                    subtitle: 'Finalist, “TMU Student Startup Competition 2024” • Product & Go-to-Market',
+                    metrics: [
+                        { label: 'Achievement', value: 'Consolation Prize (Finals)' },
+                        { label: 'Positioning', value: 'Gentle Touch, Healthy Mom & Baby' },
+                        { label: 'Deliverables', value: 'App Prototype & Intro Video' }
+                    ],
+                    problem: 'First-time expectant mothers often feel overwhelmed by fragmented health advice, miss prenatal checkups or vaccinations, and lack personalized nutrition plans tailored to each pregnancy week.',
+                    approach: 'Designed an all-in-one mobile experience combining pregnancy & health tracking, a maternal journal, AI-personalized meal plans, the Vivian consultation chatbot, and an expectant-mom community—backed by a Go-to-Market plan and product launch video.',
+                    impact: 'Advanced to the Grand Finals and won the Consolation Prize at the “TMU Student Startup Competition 2024,” praised by judges for human-centered empathy and end-to-end product polish.',
+                    gallery: [
+                        {
+                            src: 'assets/startup-award-2024.jpg',
+                            fallback: 'https://placehold.co/800x500/fff1f2/881337?text=TMU+Startup+Award+2024',
+                            caption: 'Receiving the Consolation Prize at TMU Startup Finals 2024'
+                        },
+                        {
+                            src: 'assets/startup-team-2024.jpg',
+                            fallback: 'https://placehold.co/800x500/fce7f3/881337?text=MamaCare+Team+-+TMU+Finals+2024',
+                            caption: 'MamaCare team at Hall H1 — TMU Startup Final Night'
+                        }
+                    ],
+                    video: 'assets/mamacare-intro.mp4',
+                    videoCaption: 'MamaCare App Product Introduction Video (20s)',
+                    primaryLink: '',
+                    primaryLinkLabel: ''
+                },
+                buocviet: {
+                    tag: 'DIGITAL MARKETING • LIVE WEBSITE',
+                    title: 'Bước Việt — The Ninth Step (3D2N Trekking Tour)',
+                    subtitle: 'Cloud Hunter Product Line • Chiêu Lầu Thi (~2,402 m), Hoàng Su Phì',
+                    metrics: [
+                        { label: 'Product', value: 'Bilingual Website (VI – EN)' },
+                        { label: 'Optimization', value: 'SEO Journal & Interactive Map' },
+                        { label: 'Positioning', value: 'Walk to Understand, Explore & Pause' }
+                    ],
+                    problem: 'Young professionals aged 25–44 want well-organized trekking experiences with transparent safety standards rather than mass-market check-in tours.',
+                    approach: 'Developed the Product Knowledge Base, crafted a signature 4-touchpoint journey (Cloud Passport, Cloud Moment, Silent Forest, No Phone 60 Minutes), and published an SEO-ready bilingual website featuring an interactive route map and editorial journal.',
+                    impact: 'Delivered an end-to-end workflow from product positioning to a live digital conversion channel hosted on GitHub Pages, ready for both domestic and international travelers.',
+                    gallery: [
+                        {
+                            src: 'assets/buocviet-cover.jpg',
+                            fallback: 'https://placehold.co/800x500/1f3d31/fbf9f4?text=Buoc+Viet+Live+Website',
+                            caption: 'Bước Việt Homepage — The Ninth Step (Bilingual VI–EN)'
+                        }
+                    ],
+                    primaryLink: 'https://oanh61205-collab.github.io/buoc-viet/',
+                    primaryLinkLabel: '🌐 Explore Bước Việt Live Website ↗'
+                },
+                phuclong: {
+                    tag: 'BRAND STRATEGY • MARKET ENTRY THAILAND',
+                    title: 'Phúc Long in Bangkok — “Have a Sip”',
+                    subtitle: 'Brand Management 2 (TMU) • Market Entry Strategy & TVC Series',
+                    metrics: [
+                        { label: 'Market Size', value: '$750M+ / Year (Thailand)' },
+                        { label: 'Entry Model', value: '49% PL – 51% Local JV' },
+                        { label: '6-Month Budget', value: '8.42M THB (MKT 4.60M)' }
+                    ],
+                    problem: 'Thailand’s brewed tea market is intensely saturated with 31,000+ outlets and strict sugar-tax regulations, requiring a Vietnamese brand to differentiate through heritage rather than price wars.',
+                    approach: 'Positioned Phúc Long as “Modern Vietnamese Tea Heritage” (80–135 THB/cup) targeting Gen Z and office workers in Siam/Pathum Wan. Proposed thoughtful localization (Mango Sticky Rice Oolong, Siam Pandan, 0–100% sweetness cups, Nón Quai Thao carriers, Songkran & Yi Peng sleeves) plus a Thai-style comedic TVC series: “Bold — Too Good to Refuse.”',
+                    impact: 'Produced the full strategic playbook, 6-month to 3-year KPI roadmap, and bilingual Thai–Vietnamese TVC series showcasing distinct brand personality.',
+                    gallery: [
+                        {
+                            src: 'assets/phuclong-packaging.jpg',
+                            fallback: 'https://placehold.co/800x500/ecfdf5/14532d?text=Phuc+Long+Bangkok+Packaging',
+                            caption: 'Localized Packaging Concepts: Nón Quai Thao Carrier & Thai Festival Sleeves'
+                        },
+                        {
+                            src: 'assets/phuclong-strategy.jpg',
+                            fallback: 'https://placehold.co/800x500/ecfdf5/14532d?text=Phuc+Long+Market+Entry+Strategy',
+                            caption: 'Market Entry Strategy Summary & 49/51 Joint-Venture Framework'
+                        }
+                    ],
+                    video: 'assets/phuclong-tvc.mp4',
+                    videoCaption: 'Phúc Long Thailand TVC Series — “Bold — Too Good to Refuse”',
+                    primaryLink: 'assets/phuclong-bangkok.pdf',
+                    primaryLinkLabel: '📑 Open Strategy Brief (PDF) ↗'
+                }
+            }
+        };
+
+        // =========================================================
+        // 3. CHUYỂN ĐỔI NGÔN NGỮ (VI / EN)
+        // =========================================================
+        function setLanguage(lang, skipStorage) {
+            if (lang !== 'vi' && lang !== 'en') lang = 'vi';
+            currentLang = lang;
+            const dict = uiCopy[lang];
+
+            document.documentElement.lang = lang;
+            document.title = dict.pageTitle;
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key] !== undefined) el.textContent = dict[key];
+            });
+
+            document.querySelectorAll('[data-i18n-html]').forEach(el => {
+                const key = el.getAttribute('data-i18n-html');
+                if (dict[key] !== undefined) el.innerHTML = dict[key];
+            });
+
+            const btnVi = document.getElementById('lang-btn-vi');
+            const btnEn = document.getElementById('lang-btn-en');
+            if (btnVi && btnEn) {
+                const activeCls = 'px-2.5 py-1 rounded-full bg-[#18181B] text-[#FAF8F5] transition';
+                const inactiveCls = 'px-2.5 py-1 rounded-full text-stone-600 hover:text-[#18181B] transition';
+                btnVi.className = lang === 'vi' ? activeCls : inactiveCls;
+                btnEn.className = lang === 'en' ? activeCls : inactiveCls;
+            }
+
+            if (!skipStorage) {
+                try { localStorage.setItem('portfolio_lang', lang); } catch (e) {}
+            }
+
+            // Nếu đang mở modal thì cập nhật luôn nội dung modal sang ngôn ngữ mới
+            const modal = document.getElementById('project-modal');
+            if (currentModalKey && modal && !modal.classList.contains('hidden')) {
+                openProjectModal(currentModalKey);
+            }
+        }
+
+        // =========================================================
+        // 4. LỌC DỰ ÁN & MODAL CASE STUDY
         // =========================================================
         function filterProjects(category, btnEl) {
             document.querySelectorAll('.proj-filter-btn').forEach(btn => {
@@ -565,8 +835,11 @@
         }
 
         function openProjectModal(key) {
-            const data = projectsData[key];
+            const langProjects = projectsData[currentLang] || projectsData.vi;
+            const data = langProjects[key];
             if (!data) return;
+            currentModalKey = key;
+            const dict = uiCopy[currentLang];
 
             document.getElementById('modal-tag').textContent = data.tag;
 
@@ -579,10 +852,10 @@
 
             const galleryHtml = data.gallery && data.gallery.length ? `
                 <div class="space-y-2.5">
-                    <p class="text-[11px] font-mono-ed font-bold uppercase text-stone-500">Hình ảnh thực tế</p>
+                    <p class="text-[11px] font-mono-ed font-bold uppercase text-stone-500">${dict.modalGalleryTitle}</p>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                        ${data.gallery.map(g => `
-                            <figure onclick="openLightbox(this.querySelector('img').src, '${g.caption}')" class="cursor-pointer group bg-white border ed-hairline rounded-md overflow-hidden">
+                        ${data.gallery.map((g, idx) => `
+                            <figure onclick="openModalGalleryLightbox('${key}', ${idx})" class="cursor-pointer group bg-white border ed-hairline rounded-md overflow-hidden">
                                 <img src="${g.src}" onerror="this.onerror=null; this.src='${g.fallback}';" alt="${g.caption}" class="w-full aspect-[16/10] object-cover group-hover:scale-105 transition duration-300" />
                                 <figcaption class="p-2.5 text-[11px] text-stone-600">${g.caption}</figcaption>
                             </figure>
@@ -593,11 +866,11 @@
 
             const videoHtml = data.video ? `
                 <div class="space-y-2.5">
-                    <p class="text-[11px] font-mono-ed font-bold uppercase text-stone-500">Video sản phẩm / TVC</p>
+                    <p class="text-[11px] font-mono-ed font-bold uppercase text-stone-500">${dict.modalVideoTitle}</p>
                     <div class="bg-white border ed-hairline rounded-md overflow-hidden p-2 space-y-2">
                         <video controls playsinline preload="metadata" class="w-full max-h-[380px] rounded bg-black">
                             <source src="${data.video}" type="video/mp4" />
-                            Trình duyệt của bạn không hỗ trợ phát video trực tiếp.
+                            ${dict.videoFallback}
                         </video>
                         <p class="text-[11px] text-stone-600 px-1">${data.videoCaption || ''}</p>
                     </div>
@@ -618,15 +891,15 @@
 
                 <div class="space-y-4 text-sm leading-relaxed">
                     <div class="p-4 bg-white border ed-hairline rounded-md">
-                        <p class="text-[11px] font-mono-ed font-bold text-[#881337] uppercase mb-1.5">01. Bài toán & Bối cảnh (Problem)</p>
+                        <p class="text-[11px] font-mono-ed font-bold text-[#881337] uppercase mb-1.5">${dict.modalProblem}</p>
                         <p class="text-stone-700">${data.problem}</p>
                     </div>
                     <div class="p-4 bg-white border ed-hairline rounded-md">
-                        <p class="text-[11px] font-mono-ed font-bold text-[#14532D] uppercase mb-1.5">02. Chiến lược & Thực thi (Approach)</p>
+                        <p class="text-[11px] font-mono-ed font-bold text-[#14532D] uppercase mb-1.5">${dict.modalApproach}</p>
                         <p class="text-stone-700">${data.approach}</p>
                     </div>
                     <div class="p-4 bg-[#F5F2EB] border ed-hairline rounded-md">
-                        <p class="text-[11px] font-mono-ed font-bold text-[#18181B] uppercase mb-1.5">03. Kết quả & Giá trị (Impact)</p>
+                        <p class="text-[11px] font-mono-ed font-bold text-[#18181B] uppercase mb-1.5">${dict.modalImpact}</p>
                         <p class="text-stone-800 font-medium">${data.impact}</p>
                     </div>
                 </div>
@@ -641,7 +914,19 @@
             modal.classList.add('flex');
         }
 
+        function openModalGalleryLightbox(projectKey, idx) {
+            const langProjects = projectsData[currentLang] || projectsData.vi;
+            const item = langProjects[projectKey] && langProjects[projectKey].gallery[idx];
+            if (!item) return;
+            openLightbox(item.src, item.caption);
+        }
+
+        function openXoiXoiLightbox() {
+            openLightbox('assets/Xoi_Xoi_little_cover.jpg', uiCopy[currentLang].expXoiCaption);
+        }
+
         function closeProjectModal() {
+            currentModalKey = null;
             const modal = document.getElementById('project-modal');
             modal.querySelectorAll('video').forEach(v => {
                 v.pause();
@@ -652,7 +937,7 @@
         }
 
         // =========================================================
-        // 4. LIGHTBOX, UPLOAD PREVIEW & TIỆN ÍCH CHUNG
+        // 5. LIGHTBOX & TIỆN ÍCH CHUNG
         // =========================================================
         function openLightbox(src, caption) {
             document.getElementById('lightbox-img').src = src;
@@ -678,7 +963,7 @@
                 ta.select();
                 document.execCommand('copy');
                 document.body.removeChild(ta);
-                showToast('📋 Đã sao chép email: ' + email);
+                showToast(uiCopy[currentLang].toastCopied + email);
             } catch (err) {
                 showToast('📧 Email: ' + email);
             }
@@ -709,14 +994,33 @@
         }
 
         // Gán lên window để đảm bảo tương thích tuyệt đối trong mọi môi trường
+        window.setLanguage = setLanguage;
         window.filterProjects = filterProjects;
         window.openProjectModal = openProjectModal;
+        window.openModalGalleryLightbox = openModalGalleryLightbox;
+        window.openXoiXoiLightbox = openXoiXoiLightbox;
         window.closeProjectModal = closeProjectModal;
         window.openLightbox = openLightbox;
         window.closeLightbox = closeLightbox;
         window.copyEmail = copyEmail;
         window.downloadCV = downloadCV;
         window.showToast = showToast;
+
+        // Khởi tạo ngôn ngữ từ URL (?lang=en) hoặc localStorage
+        (function initLanguage() {
+            let initial = 'vi';
+            try {
+                const params = new URLSearchParams(window.location.search);
+                const urlLang = (params.get('lang') || '').toLowerCase();
+                if (urlLang === 'en' || urlLang === 'vi') {
+                    initial = urlLang;
+                } else {
+                    const saved = localStorage.getItem('portfolio_lang');
+                    if (saved === 'en' || saved === 'vi') initial = saved;
+                }
+            } catch (e) {}
+            setLanguage(initial, true);
+        })();
 
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
